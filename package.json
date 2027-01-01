@@ -5,7 +5,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/hackf5/noax.is.git"
+    "url": "git+https://github.com/hackf5/mcp-microblog.git"
   },
   "private": true,
   "type": "module",
