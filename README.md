@@ -1,12 +1,10 @@
-# noax.is
+# mcp-microblog
 
-Noax.is is a minimal, extensible microblog that you can host for free (excluding domain costs).
+A minimal, extensible microblog that you can host for free (excluding domain costs).
 
 Since you do almost everything else through your coding agent, why are you messing around with an admin dashboard and typing into a prosemirror wrapper? Exactly, you're not. The browser and the mouse are so yesterday.
 
 You tell the coding agent to make a post, it makes that post. You tell the agent you want a new feature (a search box, an image gallery) it makes it. One Cloudflare Worker, D1 for posts, and optional R2 for images. The world is yours.
-
-See it running at [noax.is](https://noax.is).
 
 The text below is for your agent, not you. TL;DR; fellow thetan. Leave the "details" to the big guy/gal. Your squishy organic brain is too valuable to be worrying about bash scripts and CSS grids (snooze). If you can dream it you (the agent) can make it.
 
@@ -58,8 +56,8 @@ Cloudflare's API calls the last permission `Cache Settings Write`. The token pic
 ## Set up
 
 ```sh
-git clone https://github.com/hackf5/noax.is.git
-cd noax.is
+git clone https://github.com/hackf5/mcp-microblog.git
+cd mcp-microblog
 npm ci
 mkdir -p .local
 cp site.example.json .local/site.json    # then edit it
